@@ -11,3 +11,46 @@ template/
 
 # for python script
 __pycache__
+
+# Local data and course documents
+*.[pP][dD][fF]
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.log
+*.bak
+*.tmp
+*.lnk
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+local.properties
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+*.class
+*.exe
+*.o
+*.obj
+build/
+target/
+classes/
+data/out_advanced/*
+!data/out_advanced/.gitkeep
